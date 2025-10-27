@@ -22,10 +22,4 @@ This project is a full-stack application that validates bank documents (cheques 
 - **Image Processing**: pdf2image, Pillow
 - **Validation Logic**: fuzzywuzzy for near-match detection
 
-## Setup Instructions
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/your-username/bank-document-validator.git
-cd bank-document-validator
